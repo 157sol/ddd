@@ -1,0 +1,13 @@
+{
+  "name": "word-party",
+  "version": "1.0.0",
+  "description": "비밀 단어 문장 파티 멀티플레이 게임",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "socket.io": "^4.7.0"
+  }
+}
